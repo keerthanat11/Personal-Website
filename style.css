@@ -1,14 +1,77 @@
 /* STYLE SECTIONING TAGS */
 body {
- background-color: lightcyan; 
+ background-color: lightyellow; 
 }
 
 /* STYLE TEXT */
 
 h1 {
-  color: navy;
+  color: darkmagenta;
+  text-align: center;
+  font-size: 40px;
+  font-family: Rockwell;;
+}
+p{
+  color: darkblue;
+  text-align: left;
+}
+.hobbies{
+  color: #197154;
+  text-align: left;
+  font-size: 20px;
+  font-family: Rockwell
+}
+ul{
+  color: #197154;
+  text-align: left;
+  
+}
+.navbar{
+  background-color: #dcbfdf;
+  overflow: hidden;
+  list-style-type: none;
+  padding: 1em;
 }
 
+li a{
+  text-decoration: none;
+}
+li a:hover{
+  color: white ;
+}
+#tote{
+  border-color: darkred;
+}
+#gift{
+  border-color: green;
+}
+#goat{
+  border-color: #5d0404;
+}
+#leaf{
+  border-color: #b87e19;
+}
+
+main{
+  
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-right: 20%;
+  margin-left: 20%;
+  text-align: center;
+}
 /* STYLE IMAGES */
+img{
+  
+  max-width: 50%;
+  height: 20%;
+  border-radius: 10%;
+  border: 3px darkmagenta solid;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-right: 20%;
+  margin-left: 20%;
+  
+}
 
 /* STYLE NAV BAR */
